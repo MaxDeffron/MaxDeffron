@@ -1,16 +1,21 @@
-## Hi there 👋
+# Max
 
-<!--
-**MaxDeffron/MaxDeffron** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Go & Python Backend Developer · AI Infrastructure Engineer**
 
-Here are some ideas to get you started:
+Building backend systems and tools for AI workflows.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Selected work
+
+### [hasugit](https://github.com/MaxDeffron/hasugit)
+
+A per-directory shadow Git sandbox and token-saving Git shim for AI coding agents.
+
+### [deffron-connect](https://github.com/MaxDeffron/deffron-connect)
+
+A desktop VPN client for Windows and macOS with split tunneling and local routing via sing-box.
+
+## Toolkit
+
+`Go` · `Python` · `React` · `TypeScript`
